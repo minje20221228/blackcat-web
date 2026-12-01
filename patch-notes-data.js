@@ -1,8 +1,25 @@
 window.STS2_PATCH_NOTES = {
   "source": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v0002/?appid=2868840&count=80&maxlength=0&format=json",
   "rssSource": "https://steamcommunity.com/games/2868840/rss",
-  "generatedAt": "2026-11-30T08:27:50.275Z",
+  "generatedAt": "2026-12-01T02:11:56.889Z",
   "items": [
+    {
+      "id": "1850460853001260",
+      "title": "The Neowsletter - November 2026",
+      "link": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001260",
+      "pubDate": "Tue, 01 Dec 2026 00:44:33 GMT",
+      "publishedAt": "2026-12-01T00:44:33.000Z",
+      "kind": "news",
+      "category": "news",
+      "sourceLabel": "Steam Community",
+      "author": "demileaf",
+      "official": true,
+      "external": false,
+      "image": "https://clan.akamai.steamstatic.com/images/44971832/4614ce1e5030316b9473538853c81cfd9b92079b.png",
+      "summary": "Just under the wire, it's the November Neowsletter!!\nThis month has been a busy one, what with us releasing a huge beta patch with a brand new character (The Fool) and two new game modes (Blitz and Dread) as well as the long-awaited third major update to the main branch of the game. Also, Casey and Demi just got back from WePlay Expo 2026 last week right before the Thanksgiving holiday. All that considered, this issue is a bit tinier than usual. Strap in!\nWePlay Expo 2026\nSpeaking of WePlay, thank you to all of the fans who came out to check out our booth, show off your cosplays, grab some merch, and even give us presents! For those of you whom we were able to meet, it was great chatting with you and learning about your favorite (or least favorite) builds. :)\nIn lieu of a regular Mapsterpieces segment, check out some of the great custom cards and doodles fans left at the giant map at our booth:\nThe Game Awards 2026 Nomination",
+      "summaryKo": "개발진이 전하는 로드맵, 통계, Q&A, 향후 업데이트 방향을 한국어 독자가 보기 쉽게 정리했습니다.",
+      "body": "Just under the wire, it's the November Neowsletter!!\nThis month has been a busy one, what with us releasing a huge beta patch with a brand new character (The Fool) and two new game modes (Blitz and Dread) as well as the long-awaited third major update to the main branch of the game. Also, Casey and Demi just got back from WePlay Expo 2026 last week right before the Thanksgiving holiday. All that considered, this issue is a bit tinier than usual. Strap in!\nWePlay Expo 2026\nSpeaking of WePlay, thank you to all of the fans who came out to check out our booth, show off your cosplays, grab some merch, and even give us presents! For those of you whom we were able to meet, it was great chatting with you and learning about your favorite (or least favorite) builds. :)\nIn lieu of a regular Mapsterpieces segment, check out some of the great custom cards and doodles fans left at the giant map at our booth:\nThe Game Awards 2026 Nomination\nIn case you haven't heard, Slay the Spire 2 is nominated for Best Sim/Strategy at this year's Game Awards! We've said this a few times now, but we're honored to share a category with such cool games and, if you've enjoyed slaying the Spire and being a part of its evolution this year, we would greatly appreciate your vote! (https://bit.ly/tgavote) Be sure to cast your ballot by December 9th at 6PM PST.\nMerch Madness\nLook what just swooped in: you can finally hatch your very own Byrdpip with this brand new plushie by Makeship! (And no, this egg is not edible. Don't do it.) Also, as the only official, cosplay-adjacent piece of StS2 apparel, the Silent hoodie is back by popular demand! If you're interested in grabbing these limited edition goodies (https://makeship.com/slay-the-spire) you have until December 17th, but we recommend placing your pre-order now to get 10% off and free shipping on orders over $85 before the Black Friday sale ends on December 1st at 11:59PM EST!\nConnections Section\nCozy up with this month's Slay the Spire Connections puzzle (https://custom-connections-game.vercel.app/QAN9mNNxHC3SNULsWrsi)!\nCommunity Corner\nThank you to unG for this month's cozy cover image, and shoutout to the wonderful bounty of submissions we received from runner ups Agata, Jasmine, and ExcludedChair23.\nNext month's theme is: Happy Neowlidays! Anything festive or wintery will count for this one. If you'd like to submit your art for consideration, reminder that it must be submitted to us via fanmail@megacrit.com or in our Discord's (https://discord.gg/slaythespire) fanart channel, have dimensions of 800x450px, feature no text, and leave room for a title! Please make your submission by Friday, December 11th.\nAnd lastly, for this issue's roundup of fanworks, we're highlighting a few of the many spooky submissions we received during last month's Mega Crit-or-Treat event!\nThis super clever Vantom jack-o-lantern by ExcludedChair23!\nThis awesome Necrobinder cosplay by TheZeldaMuse!\nThis cute art of the Spire's slayers in monster-themed costumes by ves!\nThat's all for this month, but we'll see you again soon in the December 2026 edition!"
+    },
     {
       "id": "1850460852987470",
       "title": "Slay the Spire 2: For Your Consideration",
