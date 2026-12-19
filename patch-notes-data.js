@@ -1,7 +1,7 @@
 window.STS2_PATCH_NOTES = {
   "source": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v0002/?appid=2868840&count=80&maxlength=0&format=json",
   "rssSource": "https://steamcommunity.com/games/2868840/rss",
-  "generatedAt": "2026-12-19T12:14:41.107Z",
+  "generatedAt": "2026-12-19T17:10:05.604Z",
   "items": [
     {
       "id": "1851729137116760",
